@@ -141,6 +141,20 @@ export default function GardeningServicePage() {
       {/* Hero Banner Carousel */}
       <BannerCarousel />
 
+      {/* Portfolio Section */}
+      <AnimatedSection className="pt-16 bg-white">
+        <div className="container mx-auto px-4 sm:px-8 md:px-12">
+          <Image
+            src="/services/gardening/portfolio.webp"
+            alt="PSV Group Our Portfolio - ผลงานที่เราภูมิใจ: ทำลานจอดรถให้บริษัทชั้นนำกว่า 100 บริษัท, ปลูกต้นไม้/ปูหญ้า/ปรับภูมิทัศน์กว่า 300 ครัวเรือน, ปิดโพรงลดการทรุดตัว 85 หลัง, ปูแผ่นทางเดิน 150 หลัง, ถมที่กว่า 70 แห่ง"
+            width={1695}
+            height={928}
+            sizes="(min-width: 1024px) 1024px, 100vw"
+            className="w-full max-w-5xl h-auto mx-auto rounded-lg shadow-md"
+          />
+        </div>
+      </AnimatedSection>
+
       {/* About Service Section */}
       <AnimatedSection className="py-16 bg-white">
         <div className="container mx-auto px-12">
